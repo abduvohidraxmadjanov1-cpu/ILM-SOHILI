@@ -1,0 +1,7 @@
+{
+  "name": "Ilm Sohili SAT",
+  "description": "A futuristic, adaptive SAT preparation platform featuring Bluebook-style exams, AI tutoring, and mastery-based learning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
